@@ -1,66 +1,43 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import Link from "next/link";
+import "../styles/landing.css";
 
-export default function Home() {
+export default function LandingPage() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.js file.</h1>
+    <div>
+      <section className="landing-hero">
+        <h1 className="landing-title">Slice Through the Document.</h1>
+        <p className="landing-subtitle">
+          Stop reading 40-page PDFs. Drop your document or paste your text, and
+          instantly get the summary, the catch, and your action items.
+        </p>
+        <Link href="/app" className="btn landing-cta">
+          Start Slicing Now
+        </Link>
+      </section>
+
+      <section className="landing-features">
+        <div className="input-box">
+          <h3>Stateless & Secure</h3>
           <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
+            We process your data instantly. No databases. No stored files.
+            Complete privacy.
           </p>
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+        <div className="input-box">
+          <h3>Lightning Fast</h3>
+          <p>
+            Powered by Groq LPUs, get your document breakdowns in milliseconds,
+            not minutes.
+          </p>
         </div>
-      </main>
+        <div className="input-box">
+          <h3>Laser Focused</h3>
+          <p>
+            We don't just summarize. We find the red flags ("the catch") and
+            what you actually need to do.
+          </p>
+        </div>
+      </section>
     </div>
   );
 }

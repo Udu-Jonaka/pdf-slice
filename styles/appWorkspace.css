@@ -1,0 +1,13 @@
+.app-workspace-container {
+  padding-top: 2rem;
+}
+
+.app-workspace-subtitle {
+  color: var(--text-muted);
+}
+
+@media (max-width: 768px) {
+  .app-workspace-container {
+    padding-top: 1rem;
+  }
+}

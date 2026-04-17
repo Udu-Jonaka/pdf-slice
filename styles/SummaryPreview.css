@@ -1,0 +1,26 @@
+.preview-heading-highlights {
+  color: var(--primary-green);
+}
+
+.preview-list {
+  padding-left: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.preview-list-item {
+  margin-bottom: 0.5rem;
+}
+
+.preview-heading-catch {
+  color: #d32f2f;
+  margin-top: 1.5rem;
+}
+
+.preview-heading-actions {
+  color: #1976d2;
+  margin-top: 1.5rem;
+}
+
+.preview-empty-actions {
+  color: var(--text-muted);
+}
